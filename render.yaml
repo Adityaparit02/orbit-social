@@ -1,0 +1,20 @@
+# Render blueprint for the back end. The front end is deployed on Vercel.
+services:
+  - type: web
+    name: orbit-social-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: npm ci --omit=dev && npm run seed
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI # typed in the Render dashboard, never stored in the repository
+        sync: false
+      - key: CLIENT_ORIGIN # the Vercel address
+        sync: false
