@@ -2,6 +2,8 @@
 
 Sign up, post text or a photo, and like and comment on what others share. Built with **React, Node.js, Express and MongoDB** for the 3W Full Stack Internship assignment, with a look inspired by the TaskPlanet app.
 
+**Live app:** https://orbit-social-sage.vercel.app (the free server sleeps when idle, so the first load can take about a minute)
+
 | Phone | Comments | Desktop |
 | --- | --- | --- |
 | <img src="docs/feed-phone.png" width="220" alt="Feed on a phone"> | <img src="docs/comments-phone.png" width="220" alt="Comments on a phone"> | <img src="docs/feed-desktop.png" width="480" alt="Feed on a desktop"> |
